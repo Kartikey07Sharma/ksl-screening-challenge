@@ -8,6 +8,19 @@ A JavaScript command-line utility that:
 - Displays the sorted prime numbers along with the total number of elements processed
 - Validates user input and handles invalid entries gracefully
 
+
+# Assumption
+
+The challenge statement contains a minor ambiguity ("filter out all prime numbers" versus "sort the remaining prime numbers").
+
+This solution assumes that the intended behavior is to:
+
+1. Identify and retain prime numbers from the input list.
+2. Remove all non-prime numbers.
+3. Sort the remaining prime numbers in descending order.
+4. Display the sorted prime numbers along with the total number of elements processed.
+
+
 ## Tech Stack
 
 - JavaScript
